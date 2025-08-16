@@ -65,4 +65,4 @@ if st.session_state.show_feedback:
 # Botón para nueva ecuación
 if st.button("Generar nueva ecuación"):
     generar_nueva_ecuacion()
-    st.experimental_rerun()
+    st.rerun()
